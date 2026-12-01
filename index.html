@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en" class="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Vishal Yadav — Full Stack &amp; Frontend Developer</title>
+    <meta
+      name="description"
+      content="Portfolio of Vishal Yadav — Full Stack Developer, Frontend Developer, and B.Tech IT student at JECRC Foundation. Building modern web applications with React, FastAPI, Node.js, and AI workflows."
+    />
+    <meta
+      name="keywords"
+      content="Vishal Yadav, Full Stack Developer, Frontend Developer, React Developer, FastAPI, Node.js, Portfolio, JECRC Foundation"
+    />
+    <meta name="author" content="Vishal Yadav" />
+    <meta property="og:title" content="Vishal Yadav — Full Stack &amp; Frontend Developer" />
+    <meta
+      property="og:description"
+      content="Building digital experiences through code, creativity, and problem-solving. Explore projects, engineering experience, and GitHub work."
+    />
+    <meta property="og:type" content="website" />
+    <meta name="theme-color" content="#09090B" />
+
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap"
+      rel="stylesheet"
+    />
+
+    <script>
+      (function () {
+        try {
+          var stored = localStorage.getItem('portfolio-theme');
+          var theme = stored === 'light' || stored === 'dark' ? stored : 'dark';
+          document.documentElement.classList.toggle('dark', theme === 'dark');
+          document.documentElement.style.colorScheme = theme;
+        } catch (e) {
+          document.documentElement.classList.add('dark');
+        }
+      })();
+    </script>
+  </head>
+  <body class="bg-zinc-50 text-zinc-900 dark:bg-[#09090B] dark:text-zinc-100 antialiased selection:bg-violet-500/30 selection:text-violet-200">
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>
